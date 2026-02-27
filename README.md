@@ -1,5 +1,5 @@
 # Console-Crawler
-A lightweight, client-side web crawler written in JavaScript - expanding the script by JHaddix. This tool allows you to map out and validate internal links of a website directly from your browser's developer console.
+A lightweight, client-side web crawler written in JavaScript - expanding the "endpoint bookmarklet" script by JHaddix. This tool allows you to map out and validate internal links of a website directly from your browser's developer console.
 
 # Features
 - Real-time UI: A floating dashboard to monitor discovery, validation, and processing status.
