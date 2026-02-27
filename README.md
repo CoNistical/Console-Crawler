@@ -1,5 +1,5 @@
 # Console-Crawler
-A lightweight, client-side web crawler written in vanilla JavaScript. This tool allows you to map out and validate internal links of a website directly from your browser's developer console. It features a real-time UI overlay, concurrency management, and a results summary view.
+A lightweight, client-side web crawler written in JavaScript - expanding the script by JHaddix. This tool allows you to map out and validate internal links of a website directly from your browser's developer console.
 
 # Features
 - Real-time UI: A floating dashboard to monitor discovery, validation, and processing status.
